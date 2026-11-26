@@ -102,9 +102,4 @@ Billing distribution by payment status (Bar Chart)
 
 📈 KPI CSV → Export for dashboard integration
 
-## About the Analyst
 
-I’m Rakesh Kumar Gupta, a Data Analyst specializing in MIS automation, SQL, Python, and BI tools (Power BI, Excel).
-I transform raw business data into strategic insights for decision-making and operational excellence.
-
-🔗 Connect with me on LinkedIn - www.linkedin.com/in/rakesh-kr-gupta
