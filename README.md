@@ -1,8 +1,5 @@
 ## Hospital Management Data Analysis (SQL + Python)
 
-Author: Rakesh Kumar Gupta
-Role: Data Analyst & MIS Automation
-Date: August 2025
 
 ## Project Overview
 
