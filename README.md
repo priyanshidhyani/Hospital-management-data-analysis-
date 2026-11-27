@@ -38,19 +38,6 @@ Excel/CSV → Data handling & exports
 
 BI Storytelling → Turning raw data → management-ready insights
 
-## Key Business Insights
-
-Total Revenue: ₹5,09,844
-
-Appointment Failure Rate: 50.5% (28.5% cancellations, 22.0% no-shows)
-
-Top Specialization: Pediatrics (₹2,31,180 | 45.3% of total revenue)
-
-Best Performing Branch: Eastside Clinic (₹94,874 from completed appointments)
-
-Financial Risk: ₹3.08 Lakhs (60.5% of bills) pending/failed payments
-
-Patient Experience Gap: Avg. 142 days from registration to first appointment
 
 ## Recommendations
 
